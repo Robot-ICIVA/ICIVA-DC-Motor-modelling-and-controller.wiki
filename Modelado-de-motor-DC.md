@@ -1,7 +1,7 @@
 # Contenido:
 
 * [Diagrama del modelado del motor DC](#diagrama-del-modelado-del-motor-dc)
-* [Parametros del motor DC](#parametros-del-motor-dc)
+* [Parámetros del motor DC](#parámetros-del-motor-dc)
 * [Procedimientos para encontrar dichos parámetros](#procedimientos-para-encontrar-dichos-parámetros)
 * [Parámetros encontrados](#parámetros-encontrados)
 * [Modelado en ecuaciones del motor DC](#modelado-en-ecuaciones-del-motor-dc)
@@ -55,7 +55,7 @@ FOTO DEL OSCILOSCOPIO
 
 ### Fricción
 
-## Parametros encontrados
+## Parámetros encontrados
 
 ## Modelado en ecuaciones del motor DC
 
