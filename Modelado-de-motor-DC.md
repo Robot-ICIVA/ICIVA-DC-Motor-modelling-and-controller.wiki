@@ -14,11 +14,16 @@ Los parametros del modelado del sistema con motor DC son:
 * Inercia "In"
 * Friccion "B"
 
-## Procedimientos para encontrar dichos parametros.
+## Procedimientos para encontrar dichos parámetros
+
 1) Para encontrar el tao del motor se realizaron varias mediciones de corriente sobre diversas resistencias de entrada del orden 30-60 Ohmnios. Se observa la corriente que pasa por la resistencia de entrada y el voltaje maximo que cae sobre esta, con este valor se obtiene el voltaje de Tao conociendo que este voltaje es el 63.2% del voltaje maximo. 
-En el osciloscopio se puede observar el Tao y asi finalmente podemos determinar la inductancia del motor, con la relacion:
-Foto
+En el osciloscopio se puede observar el Tao y asi finalmente podemos determinar la inductancia del motor.
+
+* Ecuaciones:
+
+Foto de ecuaciones
  
+En el osciloscopio se puede observar el tao:
 
 FOTO DEL OSCILOSCOPIO
 
