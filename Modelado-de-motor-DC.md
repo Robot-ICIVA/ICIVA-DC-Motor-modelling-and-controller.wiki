@@ -5,10 +5,10 @@ FOTO
 ## Parametros del motor DC
 
 Los parametros del modelado del sistema con motor DC son:
-* Taho
-* Inductancia del motor "L"
+
 * Resistencia del motor "R"
-* Fuerza Electro Motriz "fem"
+* Constante de tiempo "Tau"
+* Inductancia del motor "L"
 * "Kv"
 * "Ki"
 * Inercia "In"
@@ -16,14 +16,23 @@ Los parametros del modelado del sistema con motor DC son:
 
 ## Procedimientos para encontrar dichos parámetros
 
-1) Para encontrar el tao del motor se realizaron varias mediciones de corriente sobre diversas resistencias de entrada del orden 30-60 Ohmnios. Se observa la corriente que pasa por la resistencia de entrada y el voltaje maximo que cae sobre esta, con este valor se obtiene el voltaje de Tao conociendo que este voltaje es el 63.2% del voltaje maximo. 
-En el osciloscopio se puede observar el Tao y asi finalmente podemos determinar la inductancia del motor.
+### Resistencia del motor
+
+Para poder determinar la resistencia del motor se realizaron varias medidas de corriente variando el voltaje de entrada y deteniendo el giro del motor, para asi no tener fuerza electro motriz (fem) y de esta forma tener Voltaje de inductancia despreciable. Finalmente se calculo la resistencia interna del motor con la ley de ohm.
+
+Tabla de voltajes, corriente y resistencias.
+
+
+### Constante de tiempo e inductancia del motor 
+
+Para encontrar el tau del motor se realizaron varias mediciones de corriente sobre diversas resistencias de entrada del orden 30-60 Ohmnios. Se observa la corriente que pasa por la resistencia de entrada y el voltaje maximo que cae sobre esta, con este valor se obtiene el voltaje de Tao conociendo que este voltaje es el 63.2% del voltaje maximo. 
+En el osciloscopio se puede observar el Tau y asi finalmente podemos determinar la inductancia del motor.
 
 * Ecuaciones:
 
 Foto de ecuaciones
  
-En el osciloscopio se puede observar el tao:
+En el osciloscopio se puede observar el tau:
 
 FOTO DEL OSCILOSCOPIO
 
