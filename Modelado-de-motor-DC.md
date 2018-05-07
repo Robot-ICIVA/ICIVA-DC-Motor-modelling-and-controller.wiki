@@ -55,9 +55,34 @@ FOTO DEL OSCILOSCOPIO
 
 ## Parámetros encontrados
 
+* Resistencia del motor:
+
+R = 1.1 Ohmnios
+
+* Constante de tiempo:
+
+Tau =  
+
+* Inductancia del motor:
+
+L =
+
+* Inercia:
+
+In =
+
+* Fricción:
+
+B =
+
 ## Modelado en ecuaciones del motor DC
+
+Foto de ecuaciones
 
 ## Modelado del motor DC simulado en Matlab
 
+Foto de sistema en matlab
+
 ## Simulink y script en Matlab
 
+Links de los codigos
