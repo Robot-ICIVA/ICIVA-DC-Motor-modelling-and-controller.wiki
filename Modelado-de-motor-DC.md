@@ -1,6 +1,6 @@
 # Contenido:
 
-* [Diagrama del modelado del motor DC](#Diagrama-del-modelado-del-motor-DC)
+* [Diagrama del modelado del motor DC](#diagrama-del-modelado-del-motor-DC)
 * [Parametros del motor DC](#Parametros-del-motor-DC)
 * [Procedimientos para encontrar dichos parámetros](#Procedimientos-para-encontrar-dichos-parámetros)
 * [Parametros encontrados](#Parametros-encontrados)
