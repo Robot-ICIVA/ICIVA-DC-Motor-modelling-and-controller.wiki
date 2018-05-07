@@ -1,17 +1,17 @@
 # Contenido:
 
-[Diagrama del modelado del motor DC](#Diagrama-del-modelado-del-motor-DC)
-[Parametros del motor DC](#Parametros-del-motor-DC)
-[Procedimientos para encontrar dichos parámetros](#Procedimientos-para-encontrar-dichos-parámetros)
-[Resistencia del motor](#Resistencia-del-motor)
-[Constante de tiempo e inductancia del motor](#Constante-de-tiempo-e-inductancia-del-motor)
-[Inercia](#Inercia)
-[Fricción](#Fricción)
-[Parametros encontrados](#Parametros-encontrados)
-[Modelado en ecuaciones del motor DC](#Modelado-en-ecuaciones-del-motor-DC)
-[Modelado del motor DC](#Modelado-del-motor-DC)
-[Simulación del modelo en Matlab](#Simulación-del-modelo-en-Matlab)
-[Simulink y script en Matlab](#Simulink-y-script-en-Matlab)
+* [Diagrama del modelado del motor DC](#Diagrama-del-modelado-del-motor-DC)
+* [Parametros del motor DC](#Parametros-del-motor-DC)
+* [Procedimientos para encontrar dichos parámetros](#Procedimientos-para-encontrar-dichos-parámetros)
+* [Resistencia del motor](#Resistencia-del-motor)
+* [Constante de tiempo e inductancia del motor](#Constante-de-tiempo-e-inductancia-del-motor)
+* [Inercia](#Inercia)
+* [Fricción](#Fricción)
+* [Parametros encontrados](#Parametros-encontrados)
+* [Modelado en ecuaciones del motor DC](#Modelado-en-ecuaciones-del-motor-DC)
+* [Modelado del motor DC](#Modelado-del-motor-DC)
+* [Simulación del modelo en Matlab](#Simulación-del-modelo-en-Matlab)
+* [Simulink y script en Matlab](#Simulink-y-script-en-Matlab)
 
 # Diagrama del modelado del motor DC
 
