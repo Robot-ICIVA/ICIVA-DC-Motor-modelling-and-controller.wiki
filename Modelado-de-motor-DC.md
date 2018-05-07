@@ -1,18 +1,18 @@
 # Contenido:
 
-* [Diagrama del modelado del motor DC](#diagrama-del-modelado-del-motor-DC)
-* [Parametros del motor DC](#Parametros-del-motor-DC)
-* [Procedimientos para encontrar dichos parámetros](#Procedimientos-para-encontrar-dichos-parámetros)
-* [Parametros encontrados](#Parametros-encontrados)
-* [Modelado en ecuaciones del motor DC](#Modelado-en-ecuaciones-del-motor-DC)
-* [Modelado del motor DC simulado en Matlab](#Modelado-del-motor-DC-simulado-en-Matlab)
+* [Diagrama del modelado del motor DC](#diagrama-del-modelado-del-motor-dc)
+* [Parametros del motor DC](#parametros-del-motor-dc)
+* [Procedimientos para encontrar dichos parámetros](#procedimientos-para-encontrar-dichos-parámetros)
+* [Parámetros encontrados](#parámetros-encontrados)
+* [Modelado en ecuaciones del motor DC](#modelado-en-ecuaciones-del-motor-dc)
+* [Modelado del motor DC simulado en Matlab](#modelado-del-motor-dc-simulado-en-matlab)
 * [Simulink y script en Matlab](#simulink-y-script-en-matlab)
 
 # Diagrama del modelado del motor DC
 
 FOTO
 
-## Parametros del motor DC
+## Parámetros del motor DC
 
 Los parametros del modelado del sistema con motor DC son:
 
@@ -26,10 +26,10 @@ Los parametros del modelado del sistema con motor DC son:
 
 ## Procedimientos para encontrar dichos parámetros
 
-* [Resistencia del motor](#Resistencia-del-motor)
-* [Constante de tiempo e inductancia del motor](#Constante-de-tiempo-e-inductancia-del-motor)
-* [Inercia](#Inercia)
-* [Fricción](#Fricción)
+* [Resistencia del motor](#resistencia-del-motor)
+* [Constante de tiempo e inductancia del motor](#constante-de-tiempo-e-inductancia-del-motor)
+* [Inercia](#inercia)
+* [Fricción](#fricción)
 
 ### Resistencia del motor
 
