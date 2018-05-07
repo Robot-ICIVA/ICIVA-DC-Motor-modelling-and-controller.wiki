@@ -57,21 +57,51 @@ FOTO DEL OSCILOSCOPIO
 
 * Resistencia del motor:
 
+Motor izquierdo:
+
+R = 1.1 Ohmnios
+
+Motor derecho:
+
 R = 1.1 Ohmnios
 
 * Constante de tiempo:
 
+Motor izquierdo:
+
 Tau =  
 
+Motor derecho:
+
+Tau =
+
 * Inductancia del motor:
+
+Motor izquierdo:
+
+L =
+
+Motor derecho:
 
 L =
 
 * Inercia:
 
+Motor izquierdo:
+
+In =
+
+Motor derecho:
+
 In =
 
 * Fricción:
+
+Motor izquierdo:
+
+B =
+
+Motor derecho:
 
 B =
 
@@ -83,7 +113,7 @@ Foto de ecuaciones
 
 Foto de sistema en matlab
 
-Salida del scope
+Salida del scope de ambos motores
 
 ## Simulink y script en Matlab
 
