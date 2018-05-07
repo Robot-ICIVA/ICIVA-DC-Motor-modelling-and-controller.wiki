@@ -83,6 +83,8 @@ Foto de ecuaciones
 
 Foto de sistema en matlab
 
+Salida del scope
+
 ## Simulink y script en Matlab
 
 Links de los codigos
