@@ -1,6 +1,17 @@
 # Contenido:
 
 [Diagrama del modelado del motor DC](#Diagrama-del-modelado-del-motor-DC)
+[Parametros del motor DC](#Parametros-del-motor-DC)
+[Procedimientos para encontrar dichos parámetros](#Procedimientos-para-encontrar-dichos-parámetros)
+[Resistencia del motor](#Resistencia-del-motor)
+[Constante de tiempo e inductancia del motor](#Constante-de-tiempo-e-inductancia-del-motor)
+[Inercia](#Inercia)
+[Fricción](#Fricción)
+[Parametros encontrados](#Parametros-encontrados)
+[Modelado en ecuaciones del motor DC](#Modelado-en-ecuaciones-del-motor-DC)
+[Modelado del motor DC](#Modelado-del-motor-DC)
+[Simulación del modelo en Matlab](#Simulación-del-modelo-en-Matlab)
+[Simulink y script en Matlab](#Simulink-y-script-en-Matlab)
 
 # Diagrama del modelado del motor DC
 
@@ -16,7 +27,7 @@ Los parametros del modelado del sistema con motor DC son:
 * "Kv"
 * "Ki"
 * Inercia "In"
-* Friccion "B"
+* Fricción "B"
 
 ## Procedimientos para encontrar dichos parámetros
 
@@ -40,21 +51,17 @@ En el osciloscopio se puede observar el tau:
 
 FOTO DEL OSCILOSCOPIO
 
+### Inercia 
 
-2)
-3)
-4) ...etc
+### Fricción
 
-## Parametros encontrados:
-...
-
-## Modelado del motor DC
+## Parametros encontrados
 
 ## Modelado en ecuaciones del motor DC
 
-## Sistema
+## Modelado del motor DC
 
 ## Simulación del modelo en Matlab
 
-## Simulación y códigos en Matlab:
+## Simulink y script en Matlab
 
