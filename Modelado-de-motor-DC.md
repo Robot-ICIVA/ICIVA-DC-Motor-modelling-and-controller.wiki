@@ -9,8 +9,7 @@
 * [Fricción](#Fricción)
 * [Parametros encontrados](#Parametros-encontrados)
 * [Modelado en ecuaciones del motor DC](#Modelado-en-ecuaciones-del-motor-DC)
-* [Modelado del motor DC](#Modelado-del-motor-DC)
-* [Simulación del modelo en Matlab](#Simulación-del-modelo-en-Matlab)
+* [Modelado del motor DC simulado en Matlab](#Modelado-del-motor-DC-simulado-en-Matlab)
 * [Simulink y script en Matlab](#Simulink-y-script-en-Matlab)
 
 # Diagrama del modelado del motor DC
@@ -59,9 +58,7 @@ FOTO DEL OSCILOSCOPIO
 
 ## Modelado en ecuaciones del motor DC
 
-## Modelado del motor DC
-
-## Simulación del modelo en Matlab
+## Modelado del motor DC simulado en Matlab
 
 ## Simulink y script en Matlab
 
