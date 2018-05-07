@@ -19,8 +19,6 @@ Los parametros del modelado del sistema con motor DC son:
 * Resistencia del motor "R"
 * Constante de tiempo "Tau"
 * Inductancia del motor "L"
-* "Kv"
-* "Ki"
 * Inercia "In"
 * Fricción "B"
 
