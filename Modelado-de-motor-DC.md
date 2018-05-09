@@ -10,7 +10,7 @@
 
 # Diagrama del modelado del motor DC
 
-FOTO
+![](https://github.com/Robot-ICIVA/ICIVA-DC-Motor-modelling-and-controller/blob/master/Imagenes_Proyecto/Modelado%20Motor%20DC/Diagrama_modelado.png)
 
 ## Parámetros del motor DC
 
@@ -33,7 +33,7 @@ Los parametros del modelado del sistema con motor DC son:
 
 Para poder determinar la resistencia del motor se realizaron varias medidas de corriente variando el voltaje de entrada y deteniendo el giro del motor, para asi no tener fuerza electro motriz (fem) y de esta forma tener Voltaje de inductancia despreciable. Finalmente se calculo la resistencia interna del motor con la ley de ohm.
 
-Tabla de voltajes, corriente y resistencias.
+![](https://github.com/Robot-ICIVA/ICIVA-DC-Motor-modelling-and-controller/blob/master/Imagenes_Proyecto/Modelado%20Motor%20DC/Resistenca%20interna%20de%20los%20motores.png)
 
 
 ### Constante de tiempo e inductancia del motor 
@@ -43,11 +43,13 @@ En el osciloscopio se puede observar el Tau y asi finalmente podemos determinar 
 
 * Ecuaciones:
 
-Foto de ecuaciones
+![](https://github.com/Robot-ICIVA/ICIVA-DC-Motor-modelling-and-controller/blob/master/Imagenes_Proyecto/Modelado%20Motor%20DC/EcuacionesTau.png)
  
 En el osciloscopio se puede observar el tau:
 
-FOTO DEL OSCILOSCOPIO
+![](https://github.com/Robot-ICIVA/ICIVA-DC-Motor-modelling-and-controller/blob/master/Imagenes_Proyecto/Modelado%20Motor%20DC/Osci_medida_1.jpg)
+
+![](https://github.com/Robot-ICIVA/ICIVA-DC-Motor-modelling-and-controller/blob/master/Imagenes_Proyecto/Modelado%20Motor%20DC/Osci_medida_2.jpg)
 
 ### Inercia 
 
@@ -107,11 +109,11 @@ B =
 
 ## Modelado en ecuaciones del motor DC
 
-Foto de ecuaciones
+![](https://github.com/Robot-ICIVA/ICIVA-DC-Motor-modelling-and-controller/blob/master/Imagenes_Proyecto/Modelado%20Motor%20DC/EcuacionesModelado.png)
 
 ## Modelado del motor DC simulado en Matlab
 
-Foto de sistema en matlab
+![](https://github.com/Robot-ICIVA/ICIVA-DC-Motor-modelling-and-controller/blob/master/Imagenes_Proyecto/Modelado%20Motor%20DC/Modelado_matlab.png)
 
 Salida del scope de ambos motores
 
