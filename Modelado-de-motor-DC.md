@@ -119,4 +119,4 @@ Salida del scope de ambos motores
 
 ## Simulink y script en Matlab
 
-Links de los codigos
+[Codigos](https://github.com/Robot-ICIVA/ICIVA-DC-Motor-modelling-and-controller/tree/master/Matlab/Modelado%20del%20Motor%20DC)
