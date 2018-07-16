@@ -44,24 +44,23 @@ En el osciloscopio se puede observar el Tau y asi finalmente podemos determinar 
 * Ecuaciones:
 
 Ecuaciones del modelado:
+
 ![](https://github.com/Robot-ICIVA/ICIVA-DC-Motor-modelling-and-controller/blob/master/Imagenes_Proyecto/Modelado-Motor-DC/Ecuaciones%20del%20modelado%20del%20motor%20DC.PNG)
 ![](https://github.com/Robot-ICIVA/ICIVA-DC-Motor-modelling-and-controller/blob/master/Imagenes_Proyecto/Modelado-Motor-DC/EcuacionesModelado.png)
 
 Ecuaciones del Tau:
+
 ![](https://github.com/Robot-ICIVA/ICIVA-DC-Motor-modelling-and-controller/blob/master/Imagenes_Proyecto/Modelado-Motor-DC/EcuacionesTau.png)
 
-Ecuaciones para la inercia:
-![](https://github.com/Robot-ICIVA/ICIVA-DC-Motor-modelling-and-controller/blob/master/Imagenes_Proyecto/Modelado-Motor-DC/Ecuaciones%20inercia.PNG)
- 
 En el osciloscopio se puede observar el tau:
 
 ![](https://github.com/Robot-ICIVA/ICIVA-DC-Motor-modelling-and-controller/blob/master/Imagenes_Proyecto/Modelado-Motor-DC/Osci_medida_1.jpg)
 
 ![](https://github.com/Robot-ICIVA/ICIVA-DC-Motor-modelling-and-controller/blob/master/Imagenes_Proyecto/Modelado-Motor-DC/Osci_medida_2.jpg)
 
-### Inercia 
+Ecuaciones para la inercia:
 
-### Fricción
+![](https://github.com/Robot-ICIVA/ICIVA-DC-Motor-modelling-and-controller/blob/master/Imagenes_Proyecto/Modelado-Motor-DC/Ecuaciones%20inercia.PNG)
 
 ## Parámetros encontrados
 
@@ -71,7 +70,7 @@ En el osciloscopio se puede observar el tau:
 Gráfica para calcular la resistencia de la rueda derecha:
 ![](https://github.com/Robot-ICIVA/ICIVA-DC-Motor-modelling-and-controller/blob/master/Imagenes_Proyecto/Modelado-Motor-DC/Grafico%20para%20el%20calculo%20de%20la%20resistencia%20derecha.PNG)
 
-Grafica B rueda derecha:
+Gráfica de fricción de la rueda derecha:
 ![](https://github.com/Robot-ICIVA/ICIVA-DC-Motor-modelling-and-controller/blob/master/Imagenes_Proyecto/Modelado-Motor-DC/Grafica%20B%20derecha.PNG)
 
 Grafica w obtenido vs w medido de la rueda derecha
@@ -80,13 +79,13 @@ Grafica w obtenido vs w medido de la rueda derecha
 * Motor izquierdo:
 ![](https://github.com/Robot-ICIVA/ICIVA-DC-Motor-modelling-and-controller/blob/master/Imagenes_Proyecto/Modelado-Motor-DC/Tabla%20rueda%20izquierda.PNG)
 
-Gráfica para calcular la resistencia de la rueda derecha:
+Gráfica para calcular la resistencia de la rueda izquierda:
 ![](https://github.com/Robot-ICIVA/ICIVA-DC-Motor-modelling-and-controller/blob/master/Imagenes_Proyecto/Modelado-Motor-DC/Grafico%20para%20el%20calculo%20de%20la%20resistencia%20izquierda.PNG)
 
-Grafica B rueda derecha:
+Gráfica de fricción de la rueda izquierda:
 ![](https://github.com/Robot-ICIVA/ICIVA-DC-Motor-modelling-and-controller/blob/master/Imagenes_Proyecto/Modelado-Motor-DC/Grafica%20B%20izquierda.PNG)
 
-Grafica w obtenido vs w medido de la rueda derecha
+Gráfica w obtenido vs w medido de la rueda izquierda:
 ![](https://github.com/Robot-ICIVA/ICIVA-DC-Motor-modelling-and-controller/blob/master/Imagenes_Proyecto/Modelado-Motor-DC/w%20obtenido%20vs%20w%20medido%20izquierdo.PNG)
 
 ## Modelado en ecuaciones del motor DC
