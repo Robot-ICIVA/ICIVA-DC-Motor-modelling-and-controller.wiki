@@ -57,55 +57,9 @@ En el osciloscopio se puede observar el tau:
 
 ## Parámetros encontrados
 
-* Resistencia del motor:
+* Motor Derecho:
+![](https://github.com/Robot-ICIVA/ICIVA-DC-Motor-modelling-and-controller/blob/master/Imagenes_Proyecto/Modelado-Motor-DC/Tabla%20rueda%20derecha.png)
 
-Motor izquierdo:
-
-R = 1.1 Ohmnios
-
-Motor derecho:
-
-R = 1.1 Ohmnios
-
-* Constante de tiempo:
-
-Motor izquierdo:
-
-Tau =  
-
-Motor derecho:
-
-Tau =
-
-* Inductancia del motor:
-
-Motor izquierdo:
-
-L =
-
-Motor derecho:
-
-L =
-
-* Inercia:
-
-Motor izquierdo:
-
-In =
-
-Motor derecho:
-
-In =
-
-* Fricción:
-
-Motor izquierdo:
-
-B =
-
-Motor derecho:
-
-B =
 
 ## Modelado en ecuaciones del motor DC
 
