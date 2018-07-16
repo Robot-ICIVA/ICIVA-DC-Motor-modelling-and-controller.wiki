@@ -41,7 +41,7 @@ En el osciloscopio se puede observar el Tau y asi finalmente podemos determinar 
 Ecuaciones del modelado:
 
 ![](https://github.com/Robot-ICIVA/ICIVA-DC-Motor-modelling-and-controller/blob/master/Imagenes_Proyecto/Modelado-Motor-DC/Ecuaciones%20del%20modelado%20del%20motor%20DC.PNG)
-![](https://github.com/Robot-ICIVA/ICIVA-DC-Motor-modelling-and-controller/blob/master/Imagenes_Proyecto/Modelado-Motor-DC/EcuacionesModelado.png)
+
 
 Ecuaciones del Tau:
 
