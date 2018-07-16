@@ -95,7 +95,7 @@ Salida del scope de ambos motores
 Funcion de transferencia:
 ![](https://github.com/Robot-ICIVA/ICIVA-DC-Motor-modelling-and-controller/blob/master/Imagenes_Proyecto/Modelado-Motor-DC/Funcion%20de%20trasnferencia%20simulink.PNG)
 
-[Codigos](https://github.com/Robot-ICIVA/ICIVA-DC-Motor-modelling-and-controller/tree/master/Matlab/Modelado%20del%20Motor%20DC)
+[Codigos](https://github.com/Robot-ICIVA/ICIVA-DC-Motor-modelling-and-controller/tree/master/Matlab/Modelado-del-Motor-DC)
 
 
 Regresar a [Contenido](#contenido)
