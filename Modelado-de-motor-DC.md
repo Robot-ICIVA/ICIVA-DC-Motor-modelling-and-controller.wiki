@@ -10,7 +10,7 @@
 
 # Diagrama del modelado del motor DC
 
-![Diagrama_modelado](https://github.com/Robot-ICIVA/ICIVA-DC-Motor-modelling-and-controller/blob/master/Imagenes_Proyecto/Modelado%20Motor%20DC/Diagrama_modelado.png)
+![Diagrama_modelado](https://github.com/Robot-ICIVA/ICIVA-DC-Motor-modelling-and-controller/blob/master/Imagenes_Proyecto/Modelado-Motor-DC/Diagrama_modelado.png)
 
 ## Parámetros del motor DC
 
