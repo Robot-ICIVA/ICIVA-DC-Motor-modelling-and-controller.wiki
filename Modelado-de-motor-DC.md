@@ -67,8 +67,7 @@ Grafica B rueda derecha:
 ![](https://github.com/Robot-ICIVA/ICIVA-DC-Motor-modelling-and-controller/blob/master/Imagenes_Proyecto/Modelado-Motor-DC/Grafica%20B%20derecha.PNG)
 
 Grafica w obtenido vs w medido de la rueda derecha
-![](https://github.com/Robot-ICIVA/ICIVA-DC-Motor-modelling-and-controller/blob/master/Imagenes_Proyecto/Modelado-Motor-DC/w%20obtenido%20vs%20w%20medido%20derecha.PNG)
-
+![](https://github.com/Robot-ICIVA/ICIVA-DC-Motor-modelling-and-controller/blob/master/Imagenes_Proyecto/Modelado-Motor-DC/w%20obtenido%20vs%20w%20medido%20derecho.PNG)
 
 * Motor izquierdo:
 ![](https://github.com/Robot-ICIVA/ICIVA-DC-Motor-modelling-and-controller/blob/master/Imagenes_Proyecto/Modelado-Motor-DC/Tabla%20rueda%20izquierda.PNG)
