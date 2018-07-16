@@ -91,6 +91,13 @@ Grafica w obtenido vs w medido de la rueda derecha
 
 Salida del scope de ambos motores
 
+Respuesta al sistema del motor derecho:
+![](https://github.com/Robot-ICIVA/ICIVA-DC-Motor-modelling-and-controller/blob/master/Imagenes_Proyecto/Modelado-Motor-DC/Respuesta%20al%20sistema%20MotorDerecho.png)
+
+Respuesta al sistema del motor inquierdo:
+![](https://github.com/Robot-ICIVA/ICIVA-DC-Motor-modelling-and-controller/blob/master/Imagenes_Proyecto/Modelado-Motor-DC/Respuesta%20al%20sistema%20MotorIzquierdo.png)
+
+
 ## Simulink y script en Matlab
 Funcion de transferencia:
 ![](https://github.com/Robot-ICIVA/ICIVA-DC-Motor-modelling-and-controller/blob/master/Imagenes_Proyecto/Modelado-Motor-DC/Funcion%20de%20trasnferencia%20simulink.PNG)
