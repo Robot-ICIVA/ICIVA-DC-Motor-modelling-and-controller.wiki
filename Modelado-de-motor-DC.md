@@ -94,7 +94,7 @@ Salida del scope de ambos motores
 Respuesta al sistema del motor derecho:
 ![](https://github.com/Robot-ICIVA/ICIVA-DC-Motor-modelling-and-controller/blob/master/Imagenes_Proyecto/Modelado-Motor-DC/Respuesta%20al%20sistema%20MotorDerecho.png)
 
-Respuesta al sistema del motor inquierdo:
+Respuesta al sistema del motor izquierdo:
 ![](https://github.com/Robot-ICIVA/ICIVA-DC-Motor-modelling-and-controller/blob/master/Imagenes_Proyecto/Modelado-Motor-DC/Respuesta%20al%20sistema%20MotorIzquierdo.PNG)
 
 
