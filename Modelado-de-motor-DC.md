@@ -113,7 +113,7 @@ B =
 
 ## Modelado del motor DC simulado en Matlab
 
-![Modelado_matlab](https://github.com/Robot-ICIVA/ICIVA-DC-Motor-modelling-and-controller/blob/master/Imagenes_Proyecto/Modelado-Moto-DC/Modelado_matlab.png)
+![Modelado_matlab](https://github.com/Robot-ICIVA/ICIVA-DC-Motor-modelling-and-controller/blob/master/Imagenes_Proyecto/Modelado-Motor-DC/Modelado_matlab.png)
 
 Salida del scope de ambos motores
 
