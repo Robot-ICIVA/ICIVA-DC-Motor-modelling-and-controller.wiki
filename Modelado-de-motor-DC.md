@@ -58,7 +58,7 @@ En el osciloscopio se puede observar el tau:
 ## Parámetros encontrados
 
 * Motor Derecho:
-![](https://github.com/Robot-ICIVA/ICIVA-DC-Motor-modelling-and-controller/blob/master/Imagenes_Proyecto/Modelado-Motor-DC/Tabla%20rueda%20derecha.png)
+![Tabla rueda derecha](https://github.com/Robot-ICIVA/ICIVA-DC-Motor-modelling-and-controller/blob/master/Imagenes_Proyecto/Modelado-Motor-DC/Tabla%20rueda%20derecha.png)
 
 
 ## Modelado en ecuaciones del motor DC
